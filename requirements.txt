@@ -1,0 +1,18 @@
+# PyTorch with CUDA 12.4
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch
+torchvision
+
+# Core scientific computing
+numpy
+scipy
+scikit-learn
+
+# Image processing
+pillow
+
+# Visualization
+matplotlib
+
+# Progress bars
+tqdm
